@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.env
+.env.local
+target/
+*.class
+*.jar
+.idea/
+*.iml
+.DS_Store
+.claude/
+CLAUDE.md
+AGENTS.md
+stitch_altairis_travel_backoffice_hub 2/
